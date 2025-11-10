@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+
+# Build folders
+x64/
+Debug/
+Release/
+
+# Binary
+*.exe
+*.dll
+*.obj
+*.pdb
+*.lib
